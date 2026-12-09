@@ -2,8 +2,9 @@
 
 # 🛒 Carrefour Egypt — Store Sales & Logistics Dataset Analysis (2013–2023)
 
-**Digital Egypt Pioneers Initiative (DEPI) | Track: Professional Data Analyst**
 ![Project Roadmap](Roadmap%20Infographic%20.jpeg)
+**Digital Egypt Pioneers Initiative (DEPI) | Track: Professional Data Analyst**
+
 ---
 
 ## 📌 Project Overview
