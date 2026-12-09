@@ -52,11 +52,9 @@ The dataset is modeled using a **Star Schema** architecture designed for high-pe
 
 ---
 
-## 👥 Team Members & 4-Week Roadmap
-
-| Week | Phase | Responsibilities | Team Member(s) |
-| :---: | :--- | :--- | :--- |
-| **Week 1** | **Data Prep & Modeling** | Data cleaning, feature enrichment & Star Schema design | **Ali Farag & Amr Khaled** |
-| **Week 2** | **Analysis (EDA)** | Formulating & answering 25 business questions (SQL & Python) | **Mariam Esam** |
-| **Week 3** | **Forecasting (ML)** | Sales trend forecasting, seasonality detection & ML models | **Hassan Hammad** |
-| **Week 4** | **Dashboard & Reporting** | Interactive Tableau dashboards & final executive presentation | **Heba Mohamed** |
+## 👥 Team Members
+- **Amr Khaled** – Team Leader, Data Cleaning & Data Modeling
+- **Ali Farag** – Data Cleaning, Feature Enrichment & Data Modeling
+- **Mariam Esam** – Exploratory Data Analysis (EDA) & Business Question Answering (SQL & Python)
+- **Hassan Hammad** – Sales Trend & Demand Forecasting (ML)
+- **Heba Mohamed** – Data Visualization (Tableau Dashboard) & Final Reporting
