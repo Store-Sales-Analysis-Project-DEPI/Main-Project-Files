@@ -53,7 +53,7 @@ The dataset is modeled using a **Star Schema** architecture designed for high-pe
 ---
 
 ## 👥 Team Members
-- **Amr Khaled** – Team Leader, Data Cleaning & Data Modeling
+- **Amr Khaled** – Project lead, Data Cleaning & Data Modeling
 - **Ali Farag** – Data Cleaning, Feature Enrichment & Data Modeling
 - **Mariam Esam** – Exploratory Data Analysis (EDA) & Business Question Answering (SQL & Python)
 - **Hassan Hammad** – Sales Trend & Demand Forecasting (ML)
